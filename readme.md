@@ -14,6 +14,7 @@ Show How to use Frame in devtools to improve CSS performance by using rAF
 - [What forces layout/reflow. The comprehensive list.](https://goo.gl/0sxy1M)
 - [10 Ways to Minimize Reflows and Improve Performance](https://goo.gl/egcOSg)
 - [Minimizing browser reflow  |  PageSpeed Insights  |  Google Developers](https://goo.gl/pHWSN)
+- [ReMynd](https://remyndai.com) - macOS desktop app that gives your computer local photographic memory for you and your AI agents. Captures focused windows and runs local audio transcription on your Mac, stored on your computer by default.
 
 ##  [Chrome DevTools - Live Edit CSS, Save to Disk 2012 - YouTube](https://goo.gl/rJTUI9)
 
